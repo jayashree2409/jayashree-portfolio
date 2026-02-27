@@ -1,12 +1,40 @@
+import { FaLinkedin, FaGithub, FaInstagram, FaEnvelope } from "react-icons/fa";
+import { motion } from "framer-motion";
+
 const Contact = () => {
   return (
-    <section id="contact" className="py-20 bg-black text-white text-center">
-      <h2 className="text-3xl font-bold mb-6">Contact Me</h2>
-      <p>Email: shreejaya4854@gmail.com</p>
-      <p>Phone: +91 6381591424</p>
-      <div className="mt-4">
-        <a href="https://www.linkedin.com/in/jaya2409/" target="_blank" className="mr-4">LinkedIn</a>
-        <a href="https://github.com/jayashree2409" target="_blank">GitHub</a>
+    <section id="contact" className="py-20 px-6 text-center">
+      
+      <motion.h2
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        className="text-4xl font-bold mb-6"
+      >
+        Keep In Touch
+      </motion.h2>
+
+      <p className="text-gray-400 mb-8">
+        Let’s connect and build secure & innovative solutions together.
+      </p>
+
+      <div className="flex justify-center space-x-8 text-3xl text-cyan-400">
+        
+        <a href="https://linkedin.com/in/jaya2409" target="_blank">
+          <FaLinkedin className="hover:scale-125 transition" />
+        </a>
+
+        <a href="https://github.com/jayashree2409" target="_blank">
+          <FaGithub className="hover:scale-125 transition" />
+        </a>
+
+        <a href="https://instagram.com/_.jazzy._xx_" target="_blank">
+          <FaInstagram className="hover:scale-125 transition" />
+        </a>
+
+        <a href="mailto:shreejaya4854@gmail.com">
+          <FaEnvelope className="hover:scale-125 transition" />
+        </a>
+
       </div>
     </section>
   );
