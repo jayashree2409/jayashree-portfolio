@@ -14,10 +14,10 @@ const Projects = () => {
           transition={{ type: "spring", stiffness: 200 }}
           className="bg-white/10 backdrop-blur-md border border-white/10 p-6 rounded-2xl shadow-xl hover:shadow-purple-500/30"
         >
-          <h3 className="text-xl font-semibold mb-3">Librora</h3>
+          <h3 className="text-xl font-semibold mb-3">Vulnerability Scanner</h3>
           <p className="text-gray-300">
-            Modern book management web system with real-time features.
-          </p>
+          The Web App  is designed to identify common vulnerabilities in websites, such as:
+          SQL Injection,Cross-site Scripting,Insecure HTTP Headers          </p>
         </motion.div>
 
         <motion.div
